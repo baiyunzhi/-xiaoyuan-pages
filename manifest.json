@@ -1,6 +1,6 @@
 {
   "schema": "xiaoyuan.mnq.encrypted-packet.v1",
-  "captured_at": "2026-11-29T16:28:43.574689+00:00",
-  "ciphertext_sha256": "a96ca67d16843fcae3bda87d2568056f958942e870e8b124734e89050cdd7fb3",
-  "ciphertext_bytes": 290453
+  "captured_at": "2026-11-30T20:28:49.369167+00:00",
+  "ciphertext_sha256": "9494567f74d7da8cc0876b860056c0b880a5ce4c2ff602c7dcfd165451f48a3a",
+  "ciphertext_bytes": 298469
 }
